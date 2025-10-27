@@ -1,0 +1,247 @@
+Ultra-Simple Web Interface for Farmers
+
+1. HOME SCREEN (Main Dashboard)
+Top Bar:
+
+Profile icon with farmer name: "Ramesh Kumar"
+Location: "Palghar, Maharashtra"
+Farm details: "Groundnut - 2 Acres"
+
+Main Card - Your Crop Today:
+
+Big visual progress bar showing "80% Grown"
+Current yield estimate: "1,200 kg/acre" (in RED/ORANGE)
+Possible yield: "1,800 kg/acre" (in GREEN)
+Big text: "You can grow 600 kg MORE per acre!"
+Simple smiley/sad face icon based on performance
+
+What To Do Today Card:
+
+Task 1: "⚠️ URGENT: Spray for pests today"
+
+Button: "See Photo" | Button: "Watch Video" | Button: "✓ Done"
+
+
+Task 2: "💧 Water your field tomorrow morning"
+
+Button: "See Details" | Button: "✓ Done"
+
+
+Task 3: "🌱 Apply fertilizer next Monday"
+
+Button: "How Much?" | Button: "Remind Me"
+
+
+
+Bottom: 3 Big Colored Boxes:
+
+🌤️ Weather Today: "28°C, Light Rain Expected"
+💰 Today's Price: "₹5,400 per quintal"
+📞 Call Expert: Big green button "Talk to Expert"
+
+
+2. TOP MENU (4-5 Big Buttons Only)
+
+🏠 Home - Main dashboard
+📋 My Tasks - What to do list
+🌤️ Weather - 7-day simple forecast
+💰 Market Price - Current rates
+❓ Help - Videos and help
+
+
+3. MY TASKS PAGE
+Header: "Your Work This Week"
+Completed Tasks (Greyed Out):
+
+✅ "Applied fertilizer on Monday" - DONE
+
+Pending Tasks (Color Coded by Urgency):
+RED BOX (Urgent - Do Today):
+
+"⚠️ Spray for insects NOW"
+Photo of the pest/disease
+Button: "📸 See Problem Photo"
+Button: "🎥 2-Min Video: How to Spray"
+Button: "📞 Call for Help"
+Big green button: "✓ Mark as Done"
+
+ORANGE BOX (Important - Do This Week):
+
+"💧 Give water on Thursday"
+When: "Morning 6-8 AM"
+How much: "Run pump for 2 hours"
+Why: "Plants need water, no rain expected"
+Big green button: "✓ Mark as Done"
+
+YELLOW BOX (Plan Ahead):
+
+"🌱 Buy fertilizer by next Monday"
+What to buy: "20 kg DAP"
+Where: "Nearest dealer: Ram Traders (2 km)"
+Price estimate: "₹1,200"
+Button: "Get Directions"
+Big green button: "✓ Mark as Done"
+
+
+4. WEATHER PAGE
+Today's Weather (Big Card):
+
+Big weather icon (sun/cloud/rain)
+Temperature: "28°C"
+Rain: "40% chance of rain at 3 PM"
+Wind: "Normal wind"
+Simple advice: "✅ Good day for spraying pesticides in morning"
+
+Next 7 Days (Simple Icons):
+
+Tomorrow: ☀️ 30°C - No Rain
+Wednesday: 🌤️ 29°C - No Rain
+Thursday: 🌧️ 27°C - Heavy Rain Expected
+Friday: 🌧️ 26°C - Light Rain
+Saturday: ☀️ 28°C - No Rain
+Sunday: ☀️ 29°C - No Rain
+Monday: ☁️ 28°C - Cloudy
+
+Weather Alert Box (if any):
+
+"⚠️ Heavy rain expected Thursday - Don't spray pesticides"
+
+
+5. MARKET PRICE PAGE
+Today's Price (Big Display):
+
+Crop: "Groundnut"
+Price: "₹5,400 per quintal"
+Trend: "↑ Up by ₹100 from last week" (with green arrow)
+Simple line graph showing last 30 days
+
+Where to Sell:
+
+Nearest Mandi: "Palghar APMC (8 km)"
+Button: "Get Directions"
+MSP (Government Price): "₹5,550 per quintal"
+
+Price Comparison:
+
+Last week: ₹5,300
+Last month: ₹5,100
+Last year same time: ₹4,800
+
+Simple Advice Box:
+
+"✅ Good time to sell - prices are high"
+OR "⏳ Wait 2 weeks - prices may go up"
+
+
+6. HELP PAGE
+Quick Help Sections:
+📚 Learn (Video Library):
+
+"🎥 How to identify pests" (2 min video)
+"🎥 When to water groundnut" (3 min video)
+"🎥 How to apply fertilizer" (2 min video)
+"🎥 Best time to harvest" (3 min video)
+All videos in: Hindi, Marathi, Gujarati
+
+📞 Talk to Expert:
+
+Big button: "Call Agri-Expert Now"
+WhatsApp button: "Send Question on WhatsApp"
+Phone number displayed: "1800-XXX-XXXX (Toll Free)"
+
+🌾 Success Stories:
+
+"See how Suresh increased yield by 50%"
+Photo of successful farmer
+Simple 1-minute video
+
+❓ Common Questions:
+
+"When should I sow?"
+"How much water is needed?"
+"Which fertilizer to use?"
+(Each opens simple answer page with pictures)
+
+
+7. MY FARM PAGE
+Farm Details:
+
+Farm size: "2 Acres"
+Soil type: "Clay Loam" (with simple explanation: "Good for groundnut")
+Last soil test: "January 2025"
+Soil health: "⭐⭐⭐ Good" (3/5 stars)
+
+What's Growing:
+
+Current crop: "Groundnut"
+Sowing date: "July 15, 2025"
+Expected harvest: "November 2025"
+Days remaining: "45 days"
+
+Your Yield History:
+
+Last season: "1,100 kg/acre"
+This season target: "1,800 kg/acre"
+Best farmers nearby: "2,200 kg/acre"
+Simple bar chart comparison
+
+Button: "Update Farm Details"
+
+8. COMPARISON PAGE (Optional - If Farmer Wants)
+Your Farm vs Others:
+
+Your yield: "1,200 kg/acre"
+Neighbor average: "1,500 kg/acre"
+District best: "2,200 kg/acre"
+National average: "1,400 kg/acre"
+USA average: "3,800 kg/acre"
+
+Simple bar graph showing comparison
+What Can You Improve:
+
+"💧 Better irrigation can add 300 kg"
+"🌱 Better seeds can add 200 kg"
+"🛡️ Pest control can add 100 kg"
+
+
+9. SETTINGS PAGE
+Language:
+
+Select: Hindi | Marathi | Gujarati | English
+Big buttons with language names
+
+Notifications:
+
+✅ Send me SMS alerts
+✅ Send WhatsApp messages
+✅ Weather alerts
+✅ Price alerts
+
+Profile:
+
+Name: "Ramesh Kumar"
+Phone: "98XXXXXXXX"
+Village: "Kelwa"
+Button: "Edit Details"
+
+Help & Support:
+
+Button: "Call Support"
+Button: "Watch Tutorial Video"
+Button: "Send Feedback"
+
+
+KEY DESIGN PRINCIPLES:
+✅ Only 1-2 actions per screen
+✅ Big buttons (easy to tap)
+✅ More pictures, less text
+✅ Color coding: Red=Urgent, Orange=Important, Green=Good
+✅ Simple yes/no questions instead of complex forms
+✅ Voice input option on every page
+✅ WhatsApp integration for questions
+✅ Offline mode - works without internet, syncs later
+✅ Every technical term has simple explanation with picture
+✅ Maximum 3-4 options per page
+✅ Videos max 2-3 minutes in local language
+
+The farmer should be able to complete any task in 2-3 clicks maximum!
