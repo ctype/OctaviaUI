@@ -1,5 +1,5 @@
 import { Card } from '@/components/ui/card';
-import { TrendingUp, Smile, Frown } from 'lucide-react';
+import { TrendingUp, Target } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 interface YieldComparisonProps {
@@ -15,47 +15,46 @@ export default function YieldComparison({ current, possible, unit = 'kg/acre' }:
   const isGood = percentage >= 75;
 
   return (
-    <Card className="p-8">
-      <h2 className="text-2xl font-bold text-foreground mb-6">{t('yourCropToday')}</h2>
+    <Card className="p-6 border border-border">
+      <div className="flex items-center justify-between mb-6">
+        <h2 className="text-xl font-semibold text-foreground flex items-center gap-2">
+          <Target className="w-5 h-5 text-primary" />
+          {t('yourCropToday')}
+        </h2>
+        <span className="text-3xl font-bold text-primary">{Math.round(percentage)}%</span>
+      </div>
       
-      <div className="mb-8">
-        <div className="flex justify-between items-center mb-4">
-          <span className="text-lg font-medium text-foreground">{t('grown')}</span>
-          <span className="text-3xl font-bold text-primary">{Math.round(percentage)}%</span>
-        </div>
-        <div className="w-full bg-muted rounded-full h-12 overflow-hidden relative">
+      <div className="mb-6">
+        <div className="w-full bg-muted rounded-lg h-3 overflow-hidden">
           <div
-            className="h-full bg-gradient-to-r from-primary to-primary/80 transition-all duration-500 flex items-center justify-end pr-4"
+            className="h-full bg-primary transition-all duration-500"
             style={{ width: `${percentage}%` }}
-          >
-            <span className="text-white font-bold text-lg">{Math.round(percentage)}%</span>
-          </div>
+          />
+        </div>
+        <p className="text-sm text-muted-foreground mt-2">{t('grown')}</p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-4 mb-6">
+        <div className="border border-border rounded-lg p-4">
+          <p className="text-xs font-medium text-muted-foreground mb-1 uppercase">{t('currentYield')}</p>
+          <p className="text-2xl font-bold text-foreground">{current.toLocaleString()}</p>
+          <p className="text-sm text-muted-foreground mt-1">{unit}</p>
+        </div>
+        <div className="border border-success/30 bg-success/5 rounded-lg p-4">
+          <p className="text-xs font-medium text-muted-foreground mb-1 uppercase">{t('possibleYield')}</p>
+          <p className="text-2xl font-bold text-success">{possible.toLocaleString()}</p>
+          <p className="text-sm text-muted-foreground mt-1">{unit}</p>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-6 mb-8">
-        <div className="bg-urgent/10 p-6 rounded-lg border-2 border-urgent">
-          <p className="text-sm font-medium text-muted-foreground mb-2">{t('currentYield')}</p>
-          <p className="text-4xl font-bold text-urgent">{current.toLocaleString()}</p>
-          <p className="text-lg text-muted-foreground mt-1">{unit}</p>
-        </div>
-        <div className="bg-success/10 p-6 rounded-lg border-2 border-success">
-          <p className="text-sm font-medium text-muted-foreground mb-2">{t('possibleYield')}</p>
-          <p className="text-4xl font-bold text-success">{possible.toLocaleString()}</p>
-          <p className="text-lg text-muted-foreground mt-1">{unit}</p>
-        </div>
-      </div>
-
-      <div className="bg-primary/5 p-6 rounded-lg flex items-center gap-4">
-        {isGood ? (
-          <Smile className="w-12 h-12 text-success flex-shrink-0" />
-        ) : (
-          <Frown className="w-12 h-12 text-important flex-shrink-0" />
-        )}
+      <div className="bg-muted/50 p-4 rounded-lg flex items-start gap-3 border border-border">
+        <TrendingUp className="w-5 h-5 text-success flex-shrink-0 mt-0.5" />
         <div className="flex-1">
-          <p className="text-2xl font-bold text-foreground flex items-center gap-2">
-            <TrendingUp className="w-6 h-6 text-success" />
+          <p className="text-base font-semibold text-foreground mb-1">
             {t('youCanGrowMore', { amount: difference.toLocaleString() })}
+          </p>
+          <p className="text-sm text-muted-foreground">
+            {t('followOctavia')}
           </p>
         </div>
       </div>

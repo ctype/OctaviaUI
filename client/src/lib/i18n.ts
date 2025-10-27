@@ -114,6 +114,88 @@ const resources = {
       tollFree: "Toll Free",
       minutes: "min",
       videoLibrary: "Video Library",
+      
+      // OCTAVIA Branding
+      octaviaTagline: "AI Agri-Advisor",
+      
+      // Advisory Modal
+      aiAdvisory: "AI-Powered Advisory from OCTAVIA",
+      octaviaRecommendation: "OCTAVIA Recommendation",
+      whyThisMatters: "Why This Matters",
+      howMuchQuantity: "How Much / Quantity",
+      stepByStepGuide: "Step-by-Step Guide",
+      expectedImpact: "Expected Impact",
+      globalBestPractice: "Global Best Practice",
+      gotItIllDoThis: "Got It - I'll Do This",
+      
+      // Irrigation Advisory
+      irrigationRecommendation: "Water your groundnut field tomorrow morning between 6-8 AM",
+      irrigationWhy1: "Soil moisture is at 45% - optimal level is 60-70%",
+      irrigationWhy2: "No rain expected in next 5 days",
+      irrigationWhy3: "Temperature will be 28°C - perfect for watering",
+      irrigationWhy4: "Crop is in flowering stage - critical water requirement",
+      irrigationHowMuch: "Run pump for 2 hours to deliver 25mm water depth",
+      irrigationStep1: "Check pump and pipes before starting",
+      irrigationStep2: "Water early morning to reduce evaporation",
+      irrigationStep3: "Apply water uniformly across the field",
+      irrigationStep4: "Monitor soil moisture after 6 hours",
+      irrigationImpact: "Proper irrigation can increase your yield by 200-300 kg/acre",
+      irrigationGlobal: "USA groundnut farms use drip irrigation with 40% water savings",
+      
+      // Pest Advisory
+      pestRecommendation: "Spray pesticide TODAY between 6-8 AM",
+      pestWhy1: "Aphid infestation detected in 15% of plants",
+      pestWhy2: "If not controlled, can damage 40% of crop in 7 days",
+      pestWhy3: "Weather is perfect for spraying (low wind, no rain)",
+      pestWhy4: "Early intervention prevents spread to healthy plants",
+      pestHowMuch: "Mix 200ml Imidacloprid in 200 liters water for 1 acre",
+      pestStep1: "Wear protective gear (mask, gloves)",
+      pestStep2: "Mix pesticide in recommended proportion",
+      pestStep3: "Spray on both sides of leaves",
+      pestStep4: "Avoid spraying during hot hours",
+      pestStep5: "Don't harvest for 7 days after spraying",
+      pestImpact: "Timely pest control can save 30-40% of potential crop loss",
+      pestGlobal: "Brazil uses integrated pest management reducing chemical use by 50%",
+      
+      // Fertilizer Advisory
+      fertilizerRecommendation: "Apply 20 kg DAP fertilizer next Monday",
+      fertilizerWhy1: "Soil test shows low phosphorus (12 ppm - need 25 ppm)",
+      fertilizerWhy2: "Crop is entering pod formation stage",
+      fertilizerWhy3: "Phosphorus critical for pod development",
+      fertilizerWhy4: "Nitrogen level is adequate",
+      fertilizerHowMuch: "20 kg DAP per acre, broadcast and incorporate",
+      fertilizerStep1: "Buy certified DAP from authorized dealer",
+      fertilizerStep2: "Apply when soil has moisture",
+      fertilizerStep3: "Broadcast uniformly across field",
+      fertilizerStep4: "Mix lightly into top soil",
+      fertilizerStep5: "Water lightly after application",
+      fertilizerImpact: "Proper fertilization can increase yield by 250-350 kg/acre",
+      fertilizerGlobal: "USA farmers use soil-tested nutrient management saving 25% fertilizer cost",
+      
+      // Photo/Video Viewers
+      downloadPhoto: "Download Photo",
+      closePhoto: "Close",
+      whatYouSee: "What You're Seeing",
+      pestPhoto1: "Small green aphids clustered on leaf underside",
+      pestPhoto2: "Leaves showing yellowing and curling",
+      pestPhoto3: "Sticky honeydew secretion visible",
+      duration: "Duration",
+      clickToWatch: "Click play to watch",
+      whatYouWillLearn: "What You'll Learn",
+      videoLearn1: "How to mix pesticide in correct proportion",
+      videoLearn2: "Proper protective equipment to wear",
+      videoLearn3: "Best time of day for spraying",
+      videoLearn4: "Safety precautions and first aid",
+      availableInLanguages: "Available in Hindi, Marathi, Gujarati & English with subtitles",
+      
+      // Toasts & CTAs
+      callingExpert: "Calling Agri-Expert",
+      connecting: "Connecting you to 1800-XXX-XXXX (Toll Free)",
+      taskMarkedComplete: "Task Marked Complete",
+      completedSuccessfully: "has been completed successfully!",
+      reminderSet: "Reminder Set",
+      remindMonday: "We'll remind you on Monday morning",
+      followOctavia: "Follow OCTAVIA's AI recommendations to maximize your harvest",
     }
   },
   hi: {
