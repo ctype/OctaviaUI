@@ -13,27 +13,41 @@ export default function TopBar({ farmerName, location, farmDetails }: TopBarProp
   const { t } = useTranslation();
 
   return (
-    <div className="bg-card border-b border-card-border sticky top-0 z-50 shadow-sm">
+    <div className="bg-card border-b border-border sticky top-0 z-50 shadow-sm">
       <div className="flex items-center justify-between p-4 gap-4">
-        <div className="flex items-center gap-3 flex-1 min-w-0">
-          <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
-            <User className="w-6 h-6 text-primary-foreground" />
+        <Link href="/">
+          <div className="flex items-center gap-3 hover-elevate rounded px-2 py-1 cursor-pointer" data-testid="link-home-logo">
+            <div className="flex flex-col">
+              <span className="text-2xl font-bold text-primary tracking-tight">
+                OCTAVIA
+              </span>
+              <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wider">
+                {t('octaviaTagline')}
+              </span>
+            </div>
+          </div>
+        </Link>
+        
+        <div className="flex items-center gap-2 flex-1 min-w-0 justify-center">
+          <div className="w-8 h-8 rounded-full bg-muted border border-border flex items-center justify-center flex-shrink-0">
+            <User className="w-4 h-4 text-muted-foreground" />
           </div>
           <div className="flex flex-col min-w-0">
-            <span className="font-semibold text-lg text-foreground truncate">{farmerName}</span>
-            <div className="flex items-center gap-1 text-muted-foreground text-sm">
+            <span className="font-semibold text-sm text-foreground truncate">{farmerName}</span>
+            <div className="flex items-center gap-1 text-muted-foreground text-xs">
               <MapPin className="w-3 h-3 flex-shrink-0" />
               <span className="truncate">{location}</span>
             </div>
           </div>
         </div>
+        
         <div className="flex items-center gap-3">
-          <div className="text-right hidden sm:block">
+          <div className="text-right hidden md:block">
             <span className="text-sm font-medium text-foreground">{farmDetails}</span>
           </div>
           <Link href="/settings">
             <Button variant="ghost" size="icon" data-testid="button-settings">
-              <Settings className="w-6 h-6" />
+              <Settings className="w-5 h-5" />
             </Button>
           </Link>
         </div>
